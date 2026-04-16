@@ -1,0 +1,63 @@
+{
+  "fName": "Mia",
+  "lName": "Sirila",
+  "email": "miasirila@gmail.com",
+  "phone": "+372 5687 9637",
+  "location": "Tamme 1, Tartu",
+  "birthday": "23.07.2004",
+
+  "education": [
+    {
+      "degree": "Keskkonnatehnoloogia- ja juhtimine",
+      "year": "2027-2023",
+      "school name": "Tallinna Tehnikakõrgkool"
+    },
+    {
+      "degree": "Keskharidus",
+      "year": "2023-2020",
+      "school name": "Kuusalu Keskkool"
+    },
+    {
+      "degree": "Algharidus",
+      "year": "2020-2011",
+      "school name": "Kolga Kool"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Keskkonnanõuniku praktikant",
+      "years": "2026",
+      "description": "Loksa Linnavalitsus/Jäätmekava ja jäätmehooldus eeskirja koostamine"
+    },
+    {
+      "title": "Geodeedi praktikant",
+      "years": "2025",
+      "description": "FIE Priit Kivisild/Geodeetilised mõõdistustööd ja kaartide koostamine"
+    },
+    {
+      "title": "Cateringi teenindaja",
+      "years": "2025-2022",
+      "description": "Best Catering Solutions OÜ/Toidu serveerimine ja koristamine"
+    },
+    {
+      "title": "Teenindaja",
+      "years": "2024-2022",
+      "description": "Hara Sadama Restoran/Klienditeenindus, baaritööd"
+    }
+  ],
+  "skills": [
+    "Microsoft Office",
+    "AutoCAD",
+    "GIS tarkvara"
+  ],
+  "languages": [
+    "Eesti keel - emakeel",
+    "Inglise keel - C1",
+    "Vene keel - A2"
+  ],
+  "funfacts": [
+    "Vanemmadruse kutsetunnistus",
+    "Vabatahtliku päästja tunnistus",
+    "B-kategooria juhiload"
+  ]
+}

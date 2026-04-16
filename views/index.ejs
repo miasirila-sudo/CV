@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  >
+</head>
+<body>
+    <main class="cv">
+        <section class="hero">
+            <div class="hero-name">
+                <h1><%= cvData.fName %></h1>
+                <h1><%= cvData.lName %></h1>
+            </div>
+
+    <div class="hero-contact">
+        <div class="contact-item email-item">
+            <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+            <span><%= cvData.email %></span>
+        </div>
+
+        <div class="contact-item phone-item">
+            <span class="icon"><i class="fa-solid fa-phone"></i></span>
+            <span><%= cvData.phone %></span>
+        </div>
+
+    <div class="contact-item location-item">
+      <span class="icon"><i class="fa-solid fa-location-dot"></i></span>
+      <span><%= cvData.location %></span>
+        </div>
+
+    <div class="contact-item birthday-item">
+      <span class="icon"><i class="fa-solid fa-cake-candles"></i></span>
+      <span><%= cvData.birthday %></span>
+    </div>
+    </div>    
+    <div class="hero-image">
+            <div class="CV-image">
+                <img src="/css/images/1.jpg" alt="Profile picture">
+            </div>
+</div>
+        </section>
+        <section class="education-section">
+                <h2>EDUCATION</h2>
+                <% cvData.education.forEach(item => { %>
+                    <p><strong><%= item.degree %></strong><br><%= item.year %><br><%= item['school name'] %></p>
+                <% }); %>
+            </section>
+            <section class="experience-section">
+                <h2>EXPERIENCE</h2>
+                <% cvData.experience.forEach(job => { %>
+                    <article>
+                        <h3><%= job.title %></h3>
+                        <p><%= job.year %></p>
+                        <p><%= job.description %></p>
+                    </article>
+                <% }); %>
+                <article>
+                </article>
+            </section>
+            <section class="skills-section">
+                <h2>SKILLS</h2>
+                <ul>
+                    <% cvData.skills.forEach(skill => { %>
+                        <li><%= skill %></li>
+                    <% }); %>
+                </ul>
+            </section>
+            <section class="languages-section">
+                <h2>LANGUAGES</h2>
+                <ul>
+                    <% cvData.languages.forEach(language => { %>
+                        <li><%= language %></li>
+                    <% }); %>
+                </ul>
+            </section>
+            <section class="funfacts-section">
+                <h2>FUN FACTS</h2>
+                <ul>
+                    <% cvData.funfacts.forEach(fact => { %>
+                        <li><%= fact %></li>
+                    <% }); %>
+                </ul>
+            </section>
+        </section>
+        </div>
+        </section>
+        <footer class="footer">
+            <p>2026 © Mia Sirila</p>
+        </footer>
+    </main>
+
+
+<script src="app.js"></script>
+
+
+</body>
+</html>
